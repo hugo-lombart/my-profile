@@ -1,0 +1,137 @@
+//* ============================
+   GENERAL STYLES
+============================ */
+body {
+  background-color: #f7f9fc;
+  color: #333;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+/* ============================
+   CARD DESIGN
+============================ */
+.card-white {
+  background-color: white;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  margin-bottom: 25px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-white:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* ============================
+   TITLES & TEXT
+============================ */
+h1, h2 {
+  font-family: 'Lora', serif;
+  color: #2b2b2b;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #4a90e2;
+}
+
+p {
+  margin: 20px 0;
+}
+
+/* ============================
+   IMAGE
+============================ */
+.img-circle {
+  border-radius: 50%;
+}
+
+.profile-img {
+  margin: 15px 0;
+  border: 3px solid #4a90e2;
+}
+
+/* ============================
+   BUTTON
+============================ */
+.btn-blue {
+  display: inline-block;
+  background-color: #4a90e2;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.btn-blue:hover {
+  background-color: #357abd;
+}
+
+/* ============================
+   SOCIAL MEDIA SECTION
+============================ */
+#social-media .list-inline {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+#social-media .list-inline li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+.social-link i {
+  font-size: 40px;
+  color: #4a90e2;
+  transition: color 0.3s;
+}
+
+.social-link.instagram i:hover {
+  color: #e4405f; /* Instagram pink */
+}
+
+.social-link.facebook i:hover {
+  color: #1877f2; /* Facebook blue */
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+  }
+
+  .card-white {
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
